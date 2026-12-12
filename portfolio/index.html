@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Erëza Ajdinaj — Computer &amp; Software Engineering</title>
+<meta name="description" content="Portfolio of Erëza Ajdinaj, Computer and Software Engineering student at the University of Prishtina. Algorithm benchmarks, protein-folding solvers, networking and security projects with live demos.">
+<meta name="theme-color" content="#090511">
+<meta property="og:title" content="Erëza Ajdinaj — Computer &amp; Software Engineering">
+<meta property="og:description" content="Algorithms, systems and security projects with live, interactive demos.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23140d24'/%3E%3Cpath d='M7 22 13 22 13 14 19 14 19 20 25 20 25 10' fill='none' stroke='%23a78bfa' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='25' cy='10' r='3' fill='%238b5cf6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+
+<!-- ═════════ NAV ═════════ -->
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="Erëza Ajdinaj — home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1b1230" stroke="rgba(176,148,255,.35)"/><path d="M7 22H13V14H19V20H25V10" fill="none" stroke="#a78bfa" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="25" cy="10" r="3" fill="#8b5cf6"/><circle cx="7" cy="22" r="2.2" fill="none" stroke="#c9bbff" stroke-width="1.6"/></svg>
+      Erëza Ajdinaj
+    </a>
+    <nav class="nav-links" id="navlinks" aria-label="Primary">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn primary sm nav-cta" href="#contact">Get in touch</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navlinks"><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+<!-- ═════════ HERO ═════════ -->
+<section class="hero">
+  <div class="wrap">
+    <div class="panel glow hero-card">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i>Computer &amp; Software Engineering · FIEK, Prishtina</span>
+        <h1>I build things that <span class="grad">search, fold and connect</span> — then measure them honestly.</h1>
+        <p class="lead">Engineering student drawn to hard search problems, careful benchmarks and systems that really run. The panel on the right is not a video: it is my simulated-annealing solver folding a protein, live in your browser.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#projects">Explore the projects
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <a class="btn" href="#contact">Contact me</a>
+        </div>
+        <div class="socials" aria-label="Profiles">
+          <a class="sbtn" href="https://github.com/erezaajdinaj" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></a>
+          <a class="sbtn" href="https://www.linkedin.com/in/er%C3%ABza-ajdinaj-548320410/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.83v1.54h.06c.53-.96 1.84-1.97 3.78-1.97 4.04 0 4.78 2.55 4.78 5.87V21h-4v-5.1c0-1.22-.02-2.78-1.74-2.78-1.74 0-2 1.33-2 2.69V21h-4z"/></svg></a>
+          <a class="sbtn" href="mailto:erezaajdinaj3@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1.6 2 7.4 5.6L19.4 7H4.6z"/></svg></a>
+        </div>
+        <span class="scroll-cue"><i></i>Scroll</span>
+      </div>
+      <div class="hero-viz" aria-label="Live simulated annealing folding a 36-residue HP protein">
+        <div class="viz-top"><span class="live">LIVE · SIMULATED ANNEALING</span><span>36-mer · target <b>−14</b></span></div>
+        <canvas id="heroCanvas" role="img" aria-label="A chain of hydrophobic and polar residues folding on a square lattice"></canvas>
+        <div class="viz-bot"><span>step <b id="hStep">0</b></span><span>T <b id="hT">1.50</b></span><span>energy <b id="hE">0</b></span><span>best <b id="hBest">0</b></span></div>
+        <p class="viz-note">Filled nodes are hydrophobic (H), rings are polar (P). Dashed lines are the H–H contacts that lower the energy.</p>
+      </div>
+    </div>
+
+    <div class="glance rv" aria-label="Project highlights, taken from the repositories">
+      <div class="panel stat"><b>6</b><span>search algorithms compared on 10 literature benchmarks (20–100 residues)</span><em>5 seeds · equal time budgets</em></div>
+      <div class="panel stat"><b>98.7<small>%</small></b><span>of the literature optimum reached by REMC on chains of 60–100 residues</span><em>mean over 25 runs</em></div>
+      <div class="panel stat"><b>322<small>×</small></b><span>more moves per run for Numba-compiled REMC than for pure-Python SA</span><em>166 M vs 0.5 M moves per 60 s</em></div>
+      <div class="panel stat"><b>24<small> tables</small></b><span>in the relational schema of a JavaFX airport-management system</span><em>41 foreign keys</em></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ PROJECTS ═════════ -->
+<section class="sec" id="projects">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow"><i></i>Selected work</span>
+      <h2>Projects you can poke at.</h2>
+      <p>Every demo below runs in your browser and uses real material from the repositories: my solver code, my benchmark results, my database migrations, my protocol rules and my steganography images.</p>
+    </div>
+
+    <div class="pindex rv">
+      <a class="panel pidx" href="#protein"><span class="no">01 · ALGORITHMS</span><h3>Protein folding solvers</h3><p>Six metaheuristics on an NP-complete lattice model.</p><span class="go">Python · Numba <span>↓</span></span></a>
+      <a class="panel pidx" href="#tcp"><span class="no">02 · NETWORKING</span><h3>TCP server with roles</h3><p>Multi-client server plus an HTTP monitoring endpoint.</p><span class="go">Python sockets <span>↓</span></span></a>
+      <a class="panel pidx" href="#stego"><span class="no">03 · SECURITY</span><h3>Image steganography</h3><p>Hide and recover text in the pixels of a BMP.</p><span class="go">Python · Pillow <span>↓</span></span></a>
+      <a class="panel pidx" href="#flight"><span class="no">04 · SOFTWARE</span><h3>Flight management system</h3><p>JavaFX desktop app on a 24-table MySQL schema.</p><span class="go">JavaFX · MySQL <span>↓</span></span></a>
+      <a class="panel pidx" href="#volleyball"><span class="no">05 · WEB</span><h3>Volleyball club web app</h3><p>From static pages to PHP + MySQL with a fan-XP system.</p><span class="go">PHP · MySQL <span>↓</span></span></a>
+    </div>
+
+    <!-- ───── 01 PROTEIN ───── -->
+    <article class="case" id="protein">
+      <header class="case-head rv">
+        <div>
+          <span class="no">01 / FLAGSHIP · ALGORITHMS</span>
+          <h3>Six ways to fold a protein, and which one wins.</h3>
+          <p class="sub">Folding even a toy protein is NP-complete. I implemented six solvers for the 2D HP lattice model, rebuilt three of them after measuring where they failed, and benchmarked all of them on ten literature sequences with equal time budgets.</p>
+        </div>
+        <div class="case-links"><a class="btn sm" href="https://github.com/erezaajdinaj/AI-Based-Protein-Structure-Prediction-and-Optimization" target="_blank" rel="noopener">Source on GitHub
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </header>
+
+      <div class="case-grid">
+        <aside class="panel story rv">
+          <div class="facts">
+            <div class="fact"><b>≈2.64ⁿ</b><span>self-avoiding walks for n residues (3.35×10⁸ at n = 20)</span></div>
+            <div class="fact"><b>25/25</b><span>REMC runs reached the literature optimum on chains up to 50</span></div>
+            <div class="fact"><b>−42</b><span>the 64-residue optimum, found by REMC in all 5 seeds</span></div>
+            <div class="fact"><b>77% → 38%</b><span>invalid proposals in SA after the v2 redesign (n ≥ 20)</span></div>
+          </div>
+          <details open><summary>Problem</summary><div class="body"><p>A protein is a chain of amino acids. In the HP model each one is hydrophobic (H) or polar (P), the chain sits on a square grid without crossing itself, and the energy is minus the number of H–H contacts between residues that are not chain neighbours. Finding the minimum-energy fold is NP-complete, so exhaustive search dies at around 20 residues.</p></div></details>
+          <details><summary>Approach</summary><div class="body"><ul>
+            <li>One interface for every solver: <span class="mono">solver(hp, time_limit, seed)</span>, so they can be swapped and benchmarked uniformly.</li>
+            <li><b>Hill Climbing</b> baseline, <b>Simulated Annealing</b> (pull / pivot / end moves, five cooling cycles), <b>Genetic Algorithm</b> (relative encoding, tournament, elitism), <b>Beam Search</b> (incremental state, dead-end pruning), a <b>Beam → SA hybrid</b>, and <b>REMC</b> compiled with Numba.</li>
+            <li>An experiment runner records energy, time, memory, valid / invalid moves and convergence to CSV; a plotting script produces the figures and tables.</li></ul></div></details>
+          <details><summary>My contribution</summary><div class="body"><p>I wrote the whole project for the course <i>Design and Analysis of Algorithms</i>: the solvers, the experiment harness, the analysis scripts and the written report.</p></div></details>
+          <details><summary>Hard parts</summary><div class="body"><ul>
+            <li><b>v1 wasted its budget.</b> About 77% of SA's proposals were invalid, because one changed letter in a move string swings the whole tail of the chain. Pull moves keep proposals local and valid.</li>
+            <li><b>Fair comparison.</b> Equal time budgets (20 s up to 50 residues, 60 s above), 5 seeds, and exact permutation tests instead of eyeballing curves.</li>
+            <li><b>Speed.</b> Moving REMC to Numba with an occupancy grid and in-place moves gave the largest single jump in throughput.</li></ul></div></details>
+          <details><summary>What I learned</summary><div class="body"><ul>
+            <li>Measure first: the v1 results told me exactly which design decisions to revisit.</li>
+            <li>REMC's lead is partly an <i>engineering</i> effect (322× more moves from Numba), not only an algorithmic one, so I report both.</li>
+            <li>Limits I state openly: the HP model is a simplification and does not predict real structures the way AlphaFold does; five seeds give limited statistical power; the v2 gains combine several changes that I did not ablate one by one.</li></ul></div></details>
+          <div class="tech chips"><span class="chip">Python</span><span class="chip">Numba</span><span class="chip">NumPy</span><span class="chip">pandas</span><span class="chip">Matplotlib</span></div>
+        </aside>
+
+        <div class="panel demo glow rv" id="proteinDemo">
+          <div class="demo-bar">
+            <div class="tabs" role="tablist" aria-label="Protein folding explorations">
+              <button class="tab" role="tab" aria-selected="true" aria-controls="p-live" id="t-live">Fold it live</button>
+              <button class="tab" role="tab" aria-selected="false" aria-controls="p-gap" id="t-gap">Who wins</button>
+              <button class="tab" role="tab" aria-selected="false" aria-controls="p-conv" id="t-conv">Convergence</button>
+              <button class="tab" role="tab" aria-selected="false" aria-controls="p-v2" id="t-v2">v1 → v2</button>
+              <button class="tab" role="tab" aria-selected="false" aria-controls="p-folds" id="t-folds">Real folds</button>
+            </div>
+          </div>
+          <div class="demo-body">
+            <!-- live -->
+            <div class="tabpanel" id="p-live" role="tabpanel" aria-labelledby="t-live">
+              <div class="ctrls">
+                <label for="liveSeq">Sequence</label>
+                <select id="liveSeq"></select>
+                <button class="btn sm primary" id="liveRun">Run</button>
+                <button class="btn sm" id="livePause">Pause</button>
+                <button class="btn sm" id="liveReset">New seed</button>
+              </div>
+              <div class="stage"><canvas id="liveCanvas" width="900" height="560" role="img" aria-label="Interactive protein fold"></canvas></div>
+              <div class="readout">
+                <div class="ro"><span>Step</span><b id="lStep">0</b></div>
+                <div class="ro"><span>Temperature</span><b id="lT">1.50</b></div>
+                <div class="ro"><span>Energy</span><b id="lE">0</b></div>
+                <div class="ro"><span>Best / target</span><b id="lBest">0 / 0</b></div>
+              </div>
+              <div class="stage" style="margin-top:12px"><canvas id="traceCanvas" width="900" height="170" role="img" aria-label="Energy trace over time"></canvas></div>
+              <p class="cap"><b>What you are watching:</b> a JavaScript port of the repository's simulated annealing (pull 65% / pivot 20% / end 15% moves, five cooling cycles from T = 1.5 to 0.15). The jagged energy trace is the reheating cycles at work. Each run uses a different random seed; the best fold found so far is what the panel shows when it finishes.</p>
+            </div>
+            <!-- gap -->
+            <div class="tabpanel" id="p-gap" role="tabpanel" aria-labelledby="t-gap" hidden>
+              <div class="ctrls">
+                <span class="seg" role="group" aria-label="Benchmark set">
+                  <button id="setSmall" aria-pressed="true">Chains of 20–50</button>
+                  <button id="setLarge" aria-pressed="false">Chains of 60–100</button>
+                </span>
+                <span class="seg" role="group" aria-label="Metric">
+                  <button id="mGap" aria-pressed="true">Mean gap</button>
+                  <button id="mHits" aria-pressed="false">Optimum hits</button>
+                </span>
+              </div>
+              <div class="bars" id="gapBars" aria-live="polite"></div>
+              <p class="cap" id="gapCap"></p>
+              <div class="note"><b>How to read this:</b> the gap is <i>energy − best-known energy</i>, averaged over every run (5 seeds × all sequences in the set). Lower is better; 0 means the literature optimum every time. All numbers are recomputed in the page from the CSV files in the repository.</div>
+            </div>
+            <!-- convergence -->
+            <div class="tabpanel" id="p-conv" role="tabpanel" aria-labelledby="t-conv" hidden>
+              <div class="ctrls"><label for="convSeq">Sequence</label><select id="convSeq"></select></div>
+              <div class="chart stage" style="padding:8px"><svg id="convSvg" viewBox="0 0 760 380" role="img" aria-label="Convergence of mean best energy over time"></svg></div>
+              <div class="legend" id="convLegend"></div>
+              <p class="cap">Mean best-so-far energy across 5 seeds, on a logarithmic time axis. The dashed line is the best-known energy from the literature. Curves that drop quickly and flatten low are doing the most with the least time.</p>
+            </div>
+            <!-- v2 -->
+            <div class="tabpanel" id="p-v2" role="tabpanel" aria-labelledby="t-v2" hidden>
+              <div class="pairs" id="pairs"></div>
+              <div class="note"><b>Honest caveat:</b> each v2 bundles several changes, so the improvement is a combined effect; I did not run ablations to separate them. Mean gap on chains of 20–50 residues, 25 runs per bar.</div>
+            </div>
+            <!-- folds -->
+            <div class="tabpanel" id="p-folds" role="tabpanel" aria-labelledby="t-folds" hidden>
+              <div class="ctrls"><span class="seg" role="group" aria-label="Chain"><button id="f36" aria-pressed="true">36 residues · 8 s</button><button id="f64" aria-pressed="false">64 residues · 15 s</button></span></div>
+              <div class="gallery">
+                <div><div class="stage"><canvas id="foldCanvas" width="900" height="620" role="img" aria-label="A fold produced by one of the solvers"></canvas></div><div class="hpstr" id="hpstr"></div></div>
+                <div class="algolist" id="algolist"></div>
+              </div>
+              <p class="cap">These are real outputs: I ran each solver from the repository once (seed 1) and drew the best conformation it returned. The literature optimum is −14 for the 36-mer and −42 for the 64-mer.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ───── 02 TCP ───── -->
+    <article class="case" id="tcp">
+      <header class="case-head rv">
+        <div>
+          <span class="no">02 / NETWORKING</span>
+          <h3>A TCP server that says no to the right people.</h3>
+          <p class="sub">A multi-client TCP server with role-based access, session recovery and inactivity timeouts, plus a second tiny server that exposes live statistics as JSON over HTTP. The simulator below follows the rules in <span class="mono">server.py</span>.</p>
+        </div>
+        <div class="case-links"><a class="btn sm" href="https://github.com/edonitaagj/TCP-Programimi-me-sockets" target="_blank" rel="noopener">Source on GitHub
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </header>
+      <div class="case-grid">
+        <aside class="panel story rv">
+          <div class="facts">
+            <div class="fact"><b>4</b><span>concurrent clients; the fifth is refused</span></div>
+            <div class="fact"><b>1</b><span>administrator at a time</span></div>
+            <div class="fact"><b>300 s</b><span>inactivity timeout, then the socket is closed</span></div>
+            <div class="fact"><b>:8080</b><span>HTTP <span class="mono">/stats</span> endpoint returning JSON</span></div>
+          </div>
+          <details open><summary>Problem</summary><div class="body"><p>Build a small file-server protocol on raw TCP sockets: limited capacity, authenticated roles, reconnection after a drop, and a way for an operator to watch the server without touching it.</p></div></details>
+          <details><summary>How it works</summary><div class="body"><ul>
+            <li>One <span class="mono">select()</span> loop watches the listening socket and every client socket.</li>
+            <li>A new client gets <span class="mono">AUTH_REQUIRED</span> and must answer <span class="mono">ID:role</span> (<span class="mono">admin</span> or <span class="mono">user</span>). A second admin is rejected.</li>
+            <li>Admins can <span class="mono">/list /upload /delete /search /info</span>; everyone can <span class="mono">/read</span> and <span class="mono">/download</span>. Users get a 1.5 s artificial delay, admins none.</li>
+            <li>Reconnecting with a known ID triggers session recovery and drops the stale socket.</li>
+            <li>Every message updates <span class="mono">stats.json</span>; a separate HTTP server on port 8080 serves it at <span class="mono">/stats</span>.</li></ul></div></details>
+          <details><summary>Hard parts</summary><div class="body"><ul>
+            <li>Counting connections before authentication, so unauthenticated sockets cannot exceed the limit.</li>
+            <li>Keeping roles, IDs, last-activity times and the stats file consistent when sockets die at any point.</li></ul></div></details>
+          <details><summary>What I would improve</summary><div class="body"><p>The per-role delay is a <span class="mono">sleep</span> inside the event loop, so one throttled user briefly pauses everyone. Moving it to a per-client timer is the next step.</p></div></details>
+          <div class="tech chips"><span class="chip">Python</span><span class="chip">socket</span><span class="chip">select</span><span class="chip">JSON</span><span class="chip">HTTP</span></div>
+        </aside>
+        <div class="panel demo glow rv">
+          <div class="demo-bar"><strong class="mono" style="font-size:12.5px;color:var(--lav);letter-spacing:.08em">SERVER SIMULATOR · RULES FROM server.py</strong></div>
+          <div class="demo-body">
+            <svg class="net" id="netSvg" viewBox="0 0 640 250" role="img" aria-label="Diagram: up to four clients connect to one TCP server which writes stats.json served by an HTTP monitor"></svg>
+            <div class="tcp-controls">
+              <div class="kv">1 · Connect a client</div>
+              <div class="row-c"><input type="text" id="tcpId" value="erik" aria-label="Client ID" size="8"><select id="tcpRole" aria-label="Role"><option>user</option><option>admin</option></select>
+                <button class="btn" id="tcpConnect">Connect &amp; authenticate</button><button class="btn" id="tcpRaw">Connect without ID</button></div>
+              <div class="kv">2 · Act as</div>
+              <div class="row-c"><select id="tcpActor" aria-label="Acting client"></select>
+                <button class="btn" data-cmd="/read hello.txt">/read</button><button class="btn" data-cmd="/list">/list</button><button class="btn" data-cmd="/delete test.txt">/delete</button><button class="btn" data-cmd="hello server">message</button><button class="btn" id="tcpDrop">Disconnect</button></div>
+              <div class="kv">3 · Time</div>
+              <div class="row-c"><button class="btn" id="tcpTick">Advance 120 s</button><button class="btn" id="tcpReset">Reset server</button><span class="mono muted" style="font-size:12px" id="tcpClock">server clock 0 s</span></div>
+            </div>
+            <div class="tcp" style="margin-top:14px">
+              <div><div class="kv">Server log / client replies</div><div class="term" id="tcpLog" role="log" aria-live="polite"></div></div>
+              <div><div class="kv">GET http://localhost:8080/stats</div><pre class="json" id="tcpJson"></pre></div>
+            </div>
+            <p class="cap">Try it: connect four users and a fifth is refused; connect two admins and the second is rejected; type <span class="mono">/delete</span> as a user; advance the clock past 300 s to watch idle clients get dropped; reconnect with the same ID for session recovery.</p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ───── 03 STEGO ───── -->
+    <article class="case" id="stego">
+      <header class="case-head rv">
+        <div>
+          <span class="no">03 / SECURITY</span>
+          <h3>A secret message hidden in plain pixels.</h3>
+          <p class="sub">A Python lab that hides text in a BMP image by nudging the green channel of key-selected pixels by ±1. The demo below runs the same embedding and extraction logic in your browser, on the images from the repository.</p>
+        </div>
+        <div class="case-links"><a class="btn sm" href="https://github.com/erezaajdinaj/steganography_colab_files" target="_blank" rel="noopener">Source on GitHub
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </header>
+      <div class="case-grid">
+        <aside class="panel story rv">
+          <div class="facts">
+            <div class="fact"><b>14 + 7n</b><span>bits: a 14-bit length header, then 7 bits per ASCII character</span></div>
+            <div class="fact"><b>±1</b><span>maximum change to any pixel value, in the green channel only</span></div>
+            <div class="fact"><b>0.20%</b><span>of pixels changed in the flowers image (302 of 150,000)</span></div>
+            <div class="fact"><b>key 2026</b><span>seeds the shuffle that decides which pixels carry bits</span></div>
+          </div>
+          <details open><summary>How it works</summary><div class="body"><ul>
+            <li>Convert the message to bits: 14 bits for its length, then 7 bits per character.</li>
+            <li>Shuffle the list of all pixel indices with <span class="mono">random.seed(key)</span>, so the bits land at scattered positions that only the key holder can reproduce.</li>
+            <li>For each bit, look at the least significant bit of that pixel's green value; if it differs, add or subtract 1.</li>
+            <li>Extraction repeats the same shuffle and reads those bits back.</li></ul></div></details>
+          <details><summary>Interesting part</summary><div class="body"><p>The scheme survives re-saving a lossless BMP but <b>not cropping</b>: the shuffled order depends on the image width and height, so removing a single column scrambles every position. The demo lets you try exactly that.</p></div></details>
+          <details><summary>What I learned</summary><div class="body"><ul>
+            <li>Why LSB changes are invisible to the eye yet trivial to find with a difference map.</li>
+            <li>That secrecy here rests entirely on the key, and what that means for robustness.</li></ul></div></details>
+          <div class="tech chips"><span class="chip">Python</span><span class="chip">Pillow</span><span class="chip">Colab</span></div>
+        </aside>
+        <div class="panel demo glow rv">
+          <div class="demo-bar"><div class="tabs" role="tablist" aria-label="Steganography demo">
+            <button class="tab" role="tab" aria-selected="true" aria-controls="s-cmp" id="ts-cmp">Compare &amp; reveal</button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="s-ext" id="ts-ext">Extract the secret</button>
+            <button class="tab" role="tab" aria-selected="false" aria-controls="s-emb" id="ts-emb">Hide your own</button></div></div>
+          <div class="demo-body">
+            <div class="ctrls"><label for="stImg">Cover image</label><select id="stImg"><option value="flowers">flowers.bmp (500×300)</option><option value="dice">dice.bmp (400×454)</option><option value="tiger">tiger.bmp (520×330)</option></select></div>
+            <div class="tabpanel" id="s-cmp" role="tabpanel" aria-labelledby="ts-cmp">
+              <div class="cmp" id="cmp"><canvas id="cmpBase"></canvas><div class="ov" id="cmpOv"><canvas id="cmpTop"></canvas></div><span class="tag l">original</span><span class="tag r">stego image</span><div class="hnd" id="cmpHnd">⇆</div></div>
+              <div class="ctrls" style="margin-top:12px"><input type="range" id="cmpRange" min="0" max="100" value="50" aria-label="Reveal slider"><label style="white-space:nowrap"><input type="checkbox" id="cmpDiff"> highlight changed pixels</label></div>
+              <p class="cap" id="cmpInfo"></p>
+            </div>
+            <div class="tabpanel" id="s-ext" role="tabpanel" aria-labelledby="ts-ext" hidden>
+              <div class="ctrls"><label for="exKey">Key</label><input type="number" id="exKey" value="2026" style="width:110px"><button class="btn sm primary" id="exGo">Extract from stego image</button></div>
+              <div class="msgout" id="exOut" aria-live="polite">Press extract.</div>
+              <div class="bits" id="exBits" aria-hidden="true"></div>
+              <p class="cap">The first 14 bits (amber) give the message length; the next bits are characters. With the right key the text appears. Try key <span class="mono">2027</span>: you get a different pixel order and only noise comes out.</p>
+            </div>
+            <div class="tabpanel" id="s-emb" role="tabpanel" aria-labelledby="ts-emb" hidden>
+              <div class="ctrls"><label for="emMsg">Message (ASCII, up to 120 characters)</label></div>
+              <textarea id="emMsg" maxlength="120" rows="2">Hello from the browser!</textarea>
+              <div class="ctrls" style="margin-top:10px"><label for="emKey">Key</label><input type="number" id="emKey" value="2026" style="width:110px"><button class="btn sm primary" id="emGo">Hide it</button><button class="btn sm" id="emBack" disabled>Extract it back</button><button class="btn sm" id="emCrop" disabled>Crop 1 column, then extract</button></div>
+              <div class="stage"><canvas id="emCanvas"></canvas></div>
+              <div class="msgout" id="emOut" style="margin-top:10px" aria-live="polite">Hide a message first.</div>
+              <p class="cap" id="emInfo"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ───── 04 FLIGHT ───── -->
+    <article class="case" id="flight">
+      <header class="case-head rv">
+        <div>
+          <span class="no">04 / SOFTWARE ENGINEERING · TEAM PROJECT</span>
+          <h3>An airport, modelled as 24 related tables.</h3>
+          <p class="sub">A JavaFX desktop application for managing flights, crews, reservations and passengers, built in layers on a MySQL schema. I designed the relational database architecture; the application was co-developed with teammates.</p>
+        </div>
+        <div class="case-links"><a class="btn sm" href="https://github.com/edonitaagj/Menaxhimi-i-sistemit-te-fluturimeve" target="_blank" rel="noopener">Source on GitHub
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </header>
+      <div class="case-grid">
+        <aside class="panel story rv">
+          <div class="facts">
+            <div class="fact"><b>24</b><span>tables, created by 53 numbered migration files (create, seed, alter)</span></div>
+            <div class="fact"><b>41</b><span>foreign keys enforcing integrity</span></div>
+            <div class="fact"><b>23</b><span>JavaFX views for passengers and admins</span></div>
+            <div class="fact"><b>sq · en</b><span>interface languages (i18n bundles)</span></div>
+          </div>
+          <details open><summary>Problem</summary><div class="body"><p>An airport has many interlocking facts: routes, schedules, aircraft, crews, gates, passengers, bookings and payments. The goal was an application where staff and passengers work against one consistent model.</p></div></details>
+          <details><summary>Architecture</summary><div class="body"><p>Strict layering: <b>FXML views → controllers → services → repositories → MySQL</b>, with DTOs and mappers between layers, a router and session manager for navigation, BCrypt password hashing and Albanian / English message bundles.</p></div></details>
+          <details><summary>My contribution</summary><div class="body"><ul>
+            <li>Designed the relational schema: normalisation, keys, constraints and ENUM-typed statuses (a flight alone has nine states).</li>
+            <li>Organised it as ordered migrations so the database can be rebuilt from scratch.</li></ul></div></details>
+          <details><summary>Interesting detail</summary><div class="body"><p>A flight references its schedule, airline, route, aircraft and both gates, while reservations, tickets and payments hang off passengers and flights. The graph on the right is generated from the migration files, not drawn by hand.</p></div></details>
+          <div class="tech chips"><span class="chip">Java</span><span class="chip">JavaFX</span><span class="chip">MySQL</span><span class="chip">Maven</span><span class="chip">jBCrypt</span></div>
+        </aside>
+        <div class="panel demo glow rv">
+          <div class="demo-bar"><strong class="mono" style="font-size:12.5px;color:var(--lav);letter-spacing:.08em">SCHEMA EXPLORER · PARSED FROM THE MIGRATIONS</strong></div>
+          <div class="demo-body">
+            <div class="schema">
+              <div class="stage" style="padding:6px"><svg id="schemaSvg" viewBox="0 0 884 500" role="group" aria-label="Database schema graph. Select a table to highlight its relationships."></svg></div>
+              <div>
+                <div class="ro" style="margin-bottom:10px"><span>Selected table</span><b id="scName">fluturimet</b></div>
+                <div class="kv">References</div><div class="chips" id="scRefs"></div>
+                <div class="kv" style="margin-top:12px">Referenced by</div><div class="chips" id="scBy"></div>
+                <div class="kv" style="margin-top:12px">Columns <span id="scCount"></span></div><div class="cols" id="scCols"></div>
+                <div class="kv" style="margin-top:16px">Application layers</div>
+                <div class="layers"><div class="layer"><b>Views</b><small>23 FXML screens</small></div><div class="layer"><b>Controllers</b><small>23</small></div><div class="layer"><b>Services</b><small>18 · auth, flights, bookings…</small></div><div class="layer"><b>Repositories</b><small>19</small></div><div class="layer"><b>MySQL</b><small>24 tables · 41 FKs</small></div></div>
+              </div>
+            </div>
+            <p class="cap">Hover, focus or tap a table. Highlighted edges are foreign keys; amber column names are keys that point to other tables.</p>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- ───── 05 VOLLEYBALL ───── -->
+    <article class="case" id="volleyball">
+      <header class="case-head rv">
+        <div>
+          <span class="no">05 / WEB DEVELOPMENT</span>
+          <h3>From static pages to a data-driven club platform.</h3>
+          <p class="sub">A web application for the volleyball club KV Drita (Gjilan), built in two phases: first static pages, then a PHP + MySQL system with sessions, e-mail and a fan-loyalty XP ladder.</p>
+        </div>
+        <div class="case-links"><a class="btn sm" href="https://github.com/edonitaagj/Drita-Volleyball-Club" target="_blank" rel="noopener">Source on GitHub
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </header>
+      <div class="case-grid">
+        <aside class="panel story rv">
+          <div class="facts">
+            <div class="fact"><b>2</b><span>phases: static front end, then dynamic back end</span></div>
+            <div class="fact"><b>10</b><span>MySQL tables: users, matches, players, staff, shop, tickets…</span></div>
+            <div class="fact"><b>OOP</b><span><span class="mono">Person</span> → <span class="mono">Player</span>, <span class="mono">Staff</span></span></div>
+            <div class="fact"><b>4</b><span>fan levels with growing discounts</span></div>
+          </div>
+          <details open><summary>What changed in phase two</summary><div class="body"><p>The static site became a real application: a PHP back end connected to MySQL, login and sessions, an admin dashboard, a fan dashboard, a shop with purchases, ticketing, a summer-camp form and PHPMailer-based e-mail.</p></div></details>
+          <details><summary>Structure</summary><div class="body"><ul>
+            <li>Reusable <span class="mono">header</span>, <span class="mono">footer</span> and <span class="mono">auth</span> includes keep pages consistent.</li>
+            <li>Plain PHP classes model people (<span class="mono">Person</span>, <span class="mono">Player</span>, <span class="mono">Staff</span>).</li>
+            <li>Numbered SQL migrations create and seed the database.</li></ul></div></details>
+          <details><summary>Also built</summary><div class="body"><p>A React prototype of the results page (league table, match cards and a match modal) lives in a separate repository.</p></div></details>
+          <div class="tech chips"><span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">JavaScript</span><span class="chip">CSS</span><span class="chip">PHPMailer</span><span class="chip">React</span></div>
+        </aside>
+        <div class="panel demo glow rv">
+          <div class="demo-bar"><strong class="mono" style="font-size:12.5px;color:var(--lav);letter-spacing:.08em">FAN LOYALTY LADDER · THRESHOLDS FROM fan-dashboard.php</strong></div>
+          <div class="demo-body">
+            <div class="vb">
+              <div>
+                <div class="kv">Earn XP by taking part</div>
+                <div class="ctrls"><div class="xp-big" id="xpVal">320 XP</div></div>
+                <input type="range" id="xpRange" min="0" max="1200" step="10" value="320" aria-label="Fan XP">
+                <div class="xp-rail"><div class="xp-fill" id="xpFill"></div></div>
+                <div class="xp-marks" id="xpMarks"></div>
+                <div class="ro"><span>Current level · shop discount</span><b id="xpLvl"></b></div>
+                <p class="cap">Levels default to Fan i Ri (0 XP, 0%), Fan Aktiv (200, 5%), Fan Besnik (500, 10%) and Super Fan (1000, 15%); in the application they are read from the <span class="mono">nivelet</span> table, so the club can change them.</p>
+              </div>
+              <div>
+                <div class="kv">Project layout</div>
+<pre class="tree"><b>Pages/</b>        <i>homepage, tickets, shop, login,</i>
+               <i>admin + fan dashboards, e-mail</i>
+<b>Classes/</b>      Person ← Player, Staff
+<b>Includes/</b>     header · footer · auth
+<b>Design/</b>       <i>one stylesheet per page</i>
+<b>Functions/</b>    <i>front-end JavaScript</i>
+<b>migrations/</b>   <i>numbered SQL: users, matches,</i>
+               <i>players, shop, tickets, levels…</i></pre>
+                <div class="phase" style="margin-top:14px"><div><b>PHASE I</b>Static pages, simulated data</div><div class="act"><b>PHASE II</b>PHP · MySQL · sessions · e-mail · XP levels</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <div class="rv">
+      <h3 style="font-size:1.3rem;margin:34px 0 14px">Smaller work</h3>
+      <div class="more">
+        <div class="panel mcard"><span class="chip" style="align-self:flex-start">Group project · Python</span><h4>HMAC-authenticated client–server messaging</h4><p>Client and server exchange JSON messages signed with HMAC-SHA256; the server verifies integrity and authenticity before replying. The shared secret is read from an environment variable instead of being hard-coded.</p><a class="btn sm" style="align-self:flex-start" href="https://github.com/dilonlatifaj/Grupi-2-SDH-Projekti3" target="_blank" rel="noopener">Repository ↗</a></div>
+        <div class="panel mcard"><span class="chip" style="align-self:flex-start">React prototype</span><h4>Volleyball results page</h4><p>A Create-React-App prototype of the club's results page with a league table, match cards and a match detail modal, split into reusable components.</p><a class="btn sm" style="align-self:flex-start" href="https://github.com/edonitaagj/Drita-Volleyball-Club-React-Rezultatet" target="_blank" rel="noopener">Repository ↗</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ SKILLS ═════════ -->
+<section class="sec" id="skills">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="eyebrow"><i></i>Toolbox</span><h2>What I work with.</h2><p>Only things I have used in the projects above or in coursework. No percentage bars: the projects are the evidence.</p></div>
+    <div class="skills rv">
+      <div class="panel sk"><h4>Programming</h4><p class="why">Used across every project</p><div class="chips"><span class="chip">Python</span><span class="chip">Java</span><span class="chip">JavaScript</span><span class="chip">PHP</span><span class="chip">SQL</span></div></div>
+      <div class="panel sk"><h4>AI &amp; Data</h4><p class="why">Protein folding · data labeling internship</p><div class="chips"><span class="chip">Heuristic optimization</span><span class="chip">Simulated annealing</span><span class="chip">Genetic algorithms</span><span class="chip">NumPy</span><span class="chip">pandas</span><span class="chip">Numba</span><span class="chip">Matplotlib</span><span class="chip">Data labeling</span></div></div>
+      <div class="panel sk"><h4>Software development</h4><p class="why">Flight system · club web app</p><div class="chips"><span class="chip">JavaFX</span><span class="chip">Layered / MVC architecture</span><span class="chip">OOP</span><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">jQuery</span></div></div>
+      <div class="panel sk"><h4>Databases</h4><p class="why">Schema design and migrations</p><div class="chips"><span class="chip">MySQL</span><span class="chip">Relational modelling</span><span class="chip">Foreign keys &amp; constraints</span></div></div>
+      <div class="panel sk"><h4>Cybersecurity &amp; networking</h4><p class="why">Internet Security course · SHEcurity CTF</p><div class="chips"><span class="chip">Kali Linux</span><span class="chip">TCP/IP sockets</span><span class="chip">Cisco Packet Tracer</span><span class="chip">HMAC</span><span class="chip">Steganography</span><span class="chip">CTF</span></div></div>
+      <div class="panel sk"><h4>Tools</h4><p class="why">Daily workflow</p><div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Jupyter</span><span class="chip">Google Colab</span><span class="chip">Maven</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ ABOUT + EXPERIENCE ═════════ -->
+<section class="sec" id="about">
+  <div class="wrap two">
+    <div class="rv about">
+      <div class="sec-head" style="margin-bottom:22px"><span class="eyebrow"><i></i>About</span><h2>Curious about how things work, then how well.</h2></div>
+      <p>I study Computer and Software Engineering at the University of Prishtina (FIEK) and graduate in 2027, with a <b>9.1 GPA</b>. What keeps pulling me in is the moment a problem stops being obvious: a search space too large to enumerate, a protocol with edge cases, a schema with too many relationships.</p>
+      <p>My habit is to build a first version, measure it honestly, and rebuild what the numbers criticise. Besides algorithms I enjoy software engineering and cybersecurity, and I work well in teams: I have coordinated and co-developed several university projects.</p>
+    </div>
+    <div class="rv" id="experience">
+      <div class="sec-head" style="margin-bottom:22px"><span class="eyebrow"><i></i>Experience &amp; education</span><h2>Where I have been learning.</h2></div>
+      <div class="timeline">
+        <div class="tl"><span class="when">Jul 2026 — Oct 2026</span><h4>Data Labeling &amp; AI Intern</h4><div class="org">Solaborate (HelloCare.ai)</div><p>Labeled and annotated data used to train and evaluate AI models, working through long, detail-heavy tasks to the required standard. Further details are restricted by company confidentiality.</p></div>
+        <div class="tl"><span class="when">Sep 2024 — expected 2027</span><h4>BSc, Computer and Software Engineering</h4><div class="org">University of Prishtina · FIEK · GPA 9.1</div><p>Coursework includes Design and Analysis of Algorithms, Signal Processing, Software Engineering, Human-Computer Interaction and Internet Security. Project Coordinator / Core Developer in the FIEK Engineering Project Groups.</p></div>
+        <div class="tl"><span class="when">23 Apr 2026</span><h4>SHEcurity Conference &amp; CTF 2026</h4><div class="org">Participant · cybersecurity conference and capture-the-flag</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ CONTACT ═════════ -->
+<section class="sec" id="contact">
+  <div class="wrap">
+    <div class="panel glow cta rv">
+      <div><span class="eyebrow"><i></i>Say hello</span><h2 style="margin-top:18px">Let's build something <span class="grad">worth measuring</span>.</h2><p>I am interested in internships and projects in AI / machine learning and software engineering. The quickest way to reach me is e-mail.</p></div>
+      <div class="links">
+        <a class="lnk" href="mailto:erezaajdinaj3@gmail.com"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1.6 2 7.4 5.6L19.4 7H4.6z"/></svg><div><small>Email</small><span>erezaajdinaj3@gmail.com</span></div></a>
+        <a class="lnk" href="https://github.com/erezaajdinaj" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg><div><small>GitHub</small><span>github.com/erezaajdinaj</span></div></a>
+        <a class="lnk" href="https://www.linkedin.com/in/er%C3%ABza-ajdinaj-548320410/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.83v1.54h.06c.53-.96 1.84-1.97 3.78-1.97 4.04 0 4.78 2.55 4.78 5.87V21h-4v-5.1c0-1.22-.02-2.78-1.74-2.78-1.74 0-2 1.33-2 2.69V21h-4z"/></svg><div><small>LinkedIn</small><span>linkedin.com/in/erëza-ajdinaj-548320410</span></div></a>
+      </div>
+    </div>
+    <footer class="foot"><span>© <span id="yr">2026</span> Erëza Ajdinaj · Built by hand with HTML, CSS and JavaScript — no frameworks.</span><a class="totop" href="#top">Back to top ↑</a></footer>
+  </div>
+</section>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/pyrandom.js"></script>
+<script src="js/hpsa.js"></script>
+<script src="js/lattice.js"></script>
+<script src="js/main.js"></script>
+<script src="js/protein.js"></script>
+<script src="js/tcp.js"></script>
+<script src="js/stego.js"></script>
+<script src="js/flight.js"></script>
+<script src="js/volley.js"></script>
+</body>
+</html>
